@@ -1,0 +1,30 @@
+{
+  "appId": "com.eazyabc.anami",
+  "appName": "أنعامي",
+  "webDir": "www",
+  "server": {
+    "url": "https://d3opuzz1bs54ax.cloudfront.net/",
+    "allowNavigation": [
+      "d3opuzz1bs54ax.cloudfront.net"
+    ],
+    "errorPath": "index.html"
+  },
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#F3E7CF",
+    "limitsNavigationsToAppBoundDomains": false
+  },
+  "plugins": {
+    "PushNotifications": {
+      "presentationOptions": [
+        "badge",
+        "sound",
+        "alert"
+      ]
+    },
+    "Keyboard": {
+      "resize": "native",
+      "resizeOnFullScreen": true
+    }
+  }
+}
